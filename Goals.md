@@ -1,2 +1,0 @@
-Goals of the platform.
-
